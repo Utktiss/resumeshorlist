@@ -1,0 +1,4 @@
+file,expected_ctc_lpa,highest_qualification,years_exp,role_titles,tier
+rahul_resume.pdf,18,Masters,3.0,Data Analyst; BI Analyst,Tier-2
+ananya_resume.pdf,24,MBA,4.5,Senior Data Analyst,Tier-1
+sam_resume.docx,12,Bachelors,1.5,Business Analyst,Other
